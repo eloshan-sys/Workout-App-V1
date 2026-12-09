@@ -1,5 +1,5 @@
-const CACHE = 'training-v26';
-const ASSETS = ['./index.html','./manifest.json','./icon-192.png','./icon-512.png','./zip.min.js'];
+const CACHE = 'training-v27';
+const ASSETS = ['./index.html','./manifest.json','./badger-192.png','./badger-512.png','./zip.min.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(ASSETS.map(u => c.add(u).catch(err => console.warn('SW skip:', u, err))))).then(() => self.skipWaiting()));
 });
